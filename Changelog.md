@@ -52,9 +52,17 @@ Style Notes
 
   * Added `PAD_ROTATION_[HORIZONTAL|VERTICAL|CORNER]` for pad cells that require it (e.g. sky130).
 
+  * Added `PAD_SPACING_MULTIPLE` to make the pad spacing configurable.
+
+  * Added `PAD_TRIM_ROWS` to allow for pad rings with fewer than four rows.
+
 * OpenROAD.GeneratePDN
 
   * Added `PDN_CORE_RING_CONNECT_TO_PAD_LAYERS` to restrict the layers for connecting to pads.
+
+* OpenROAD.RepairDesign
+
+  * Use `SYNTH_BUFFER_CELL` for port buffering.
 
 ## Tool Updates
 
@@ -69,6 +77,7 @@ Style Notes
   * Updated Verilator to `5.046`
   * Updated Iverilog to `13.0`
   * Updated KLayout to `0.30.9`
+* Updated Ciel to 2.5.0
 
 ## Misc. Enhancements/Bugfixes
 
